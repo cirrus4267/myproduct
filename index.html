@@ -1,14 +1,48 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendations</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Travel Recommendations</h1>
+        <p>Find your next adventure</p>
+    </header>
+
+    <main>
+        <section id="preferences">
+            <h2>Your Preferences</h2>
+            <form id="preferences-form">
+                <label for="interests">Interests:</label>
+                <input type="text" id="interests" placeholder="e.g., beaches, mountains, cities">
+
+                <label for="budget">Budget:</label>
+                <select id="budget">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <button type="submit">Get Recommendations</button>
+            </form>
+        </section>
+
+        <section id="recommendations">
+            <h2>Recommendations</h2>
+            <div id="recommendations-container">
+                <!-- Recommendations will be displayed here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Travel Recommendations</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
